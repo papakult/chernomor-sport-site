@@ -6,59 +6,8 @@
   gap: 10px 20px;
   margin-top: 16px;
 }
-.privacy-links a, .privacy-links button, .privacy-documents a {
-  color: #91e7ec;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.privacy-links button {
-  border: 0;
-  background: transparent;
-  font: inherit;
-  cursor: pointer;
-}
-.privacy-banner {
-  position: fixed;
-  z-index: 180;
-  inset: auto 18px 18px auto;
-  box-sizing: border-box;
-  width: min(420px, calc(100% - 36px));
-  max-height: calc(100dvh - 36px);
-  overflow: auto;
-  padding: 18px;
-  border: 1px solid #36636c;
-  border-radius: 12px;
-  background: #101a1e;
-  color: #f2f5f6;
-  box-shadow: 0 10px 44px #0009;
-  font: 400 14px/1.5 Inter, sans-serif;
-}
-.privacy-banner h2 { font-size: 19px; }
-.privacy-banner p { margin: 8px 0; }
-.privacy-checkbox { display: flex; align-items: flex-start; gap: 9px; margin-top: 12px; cursor: pointer; }
-.privacy-checkbox input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: #91e7ec; }
-.privacy-documents { display: flex; flex-wrap: wrap; gap: 8px 16px; }
-.privacy-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
-.privacy-actions button {
-  min-height: 44px;
-  padding: 6px 9px;
-  border: 1px solid #67868c;
-  border-radius: 6px;
-  background: #18282e;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
-}
-.privacy-actions button:hover { background: #264047; }
-.privacy-banner :focus-visible, .privacy-links :focus-visible,
-.privacy-page a:focus-visible { outline: 2px solid #91e7ec; outline-offset: 4px; }
-@media (max-width: 1150px) {
-  .privacy-banner { bottom: 63px; max-height: calc(100dvh - 77px); }
-}
-@media (max-width: 380px) {
-  .privacy-banner { inset-inline: 10px; width: auto; }
-  .privacy-actions { grid-template-columns: 1fr; }
-}
+.privacy-links a { color: #91e7ec; text-decoration: underline; text-underline-offset: 3px; }
+.privacy-links a:focus-visible, .privacy-page a:focus-visible { outline: 2px solid #91e7ec; outline-offset: 4px; }
 .route-card { align-self: start; padding: 25px; background: #151f23; border: 1px solid #36636c; }
 .route-card p { margin: 8px 0 16px; }
 .route-card a { margin: 0 8px 8px 0; }
